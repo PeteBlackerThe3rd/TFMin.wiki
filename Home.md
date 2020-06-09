@@ -36,4 +36,3 @@ Classifier
 
 [Tutorial 5](/tutorials/Tutorial-5-Building-Code-for-the-LEON-3) : Building Code for the LEON 3
 
-[Code Reference](/reference/index) : Doxygen reference documentation
