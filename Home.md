@@ -33,6 +33,3 @@ Classifier
 [Tutorial 3](/tutorials/Tutorial-3-Validating-the-Accuracy-of-a-Model) : Validating the Accuracy of a Model
 
 [Tutorial 4](/tutorials/Tutorial-4-Adding-Support-for-More-Operations) : Adding Support for More Operations
-
-[Tutorial 5](/tutorials/Tutorial-5-Building-Code-for-the-LEON-3) : Building Code for the LEON 3
-
