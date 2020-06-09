@@ -118,9 +118,3 @@ it can be easily copy and pasted into a range of programs for further analysis.
 
 ### Summary
 This tutorial should have demonstrated how to generate use the timing method of the MNIST inference model.
-
----
-[Previous Tutorial](/Tutorials/Tutorial-1-Exporting-a-Basic-MNIST-Classifier) - Exporting a basic MNIST Classifier
-
-[Next Tutorial](/Tutorials/Tutorial-3-Validating-the-Accuracy-of-a-Model) - Validating the Accuracy of a Model
-
