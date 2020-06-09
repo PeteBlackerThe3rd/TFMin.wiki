@@ -267,5 +267,3 @@ This tutorial should have explained how to integrate the TFMin code generator in
 TensorFlow script, generate a C++ version of a model and integrate it into a simple project. Next we will 
 look at generating additional methods to automatically analyse the generated model.
 
-[Next Tutorial](/Tutorials/Tutorial-2-Evaluating-the-Runtime-of-a-Model) - Evaluating the Runtime of a Model
-
