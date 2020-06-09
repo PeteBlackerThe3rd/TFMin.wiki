@@ -19,17 +19,3 @@ by Airbus.
 If you use this library in further research please cite the following publication:
 
 * [Blacker, P., Bridges, C.P., Hadfield, S., 2019, July. Rapid Prototyping of Deep Learning Models on Radiation Hardened CPUs. In Thirteenth NASA/ESA Conference on Adaptive Hardware and Systems (AHS 2019). IEEE.](http://epubs.surrey.ac.uk/852310/1/Rapid%20Prototyping%20of%20Deep%20Learning%20Models%20on%20Radiation%20Hardened%20CPUs.pdf)
-
-### Guides
-
-[Installation Guide](/Installation-Guide) : Describes how to install and test the library.
-
-[Tutorial 1](/tutorials/Tutorial-1-Exporting-a-Basic-MNIST-Classifier) : Training and Exporting a Simple MNIST
-Classifier
-
-[Tutorial 2](/tutorials/Tutorial-2-Evaluating-the-Runtime-of-a-Model) : Evaluating the Runtime of the MNIST
-Classifier
-
-[Tutorial 3](/tutorials/Tutorial-3-Validating-the-Accuracy-of-a-Model) : Validating the Accuracy of a Model
-
-[Tutorial 4](/tutorials/Tutorial-4-Adding-Support-for-More-Operations) : Adding Support for More Operations
