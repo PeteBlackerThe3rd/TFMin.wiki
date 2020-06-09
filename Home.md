@@ -22,8 +22,7 @@ If you use this library in further research please cite the following publicatio
 
 ### Guides
 
-[Installation Guide](/Installation-Guide) : Describes how to install and test the library, as well as the additional steps
-required to be able to cross-compile and test LEON 3 compatable versions of TensorFlow models.
+[Installation Guide](/Installation-Guide) : Describes how to install and test the library.
 
 [Tutorial 1](/tutorials/Tutorial-1-Exporting-a-Basic-MNIST-Classifier) : Training and Exporting a Simple MNIST
 Classifier
