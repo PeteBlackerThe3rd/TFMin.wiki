@@ -93,9 +93,3 @@ Verification Passed.
 ### Summary
 This tutorial should have demonstrated how to generate use the validate() method of the MNIST inference model to
 validate that the C++ implementation produces the same results as the TensorFlow original.
-
----
-[Previous Tutorial](/Tutorials/Tutorial-2-Evaluating-the-Runtime-of-a-Model) - Evaluating the Runtime of a Model
-
-[Next Tutorial](/Tutorials/Tutorial-4-Adding-Support-for-More-Operations) - Adding Support for More Operations
-
