@@ -217,8 +217,3 @@ explored to get a deeper understanding.
 In keeping with the open-source ethos we encourage any developers to share any new OpKernels they develop under the same
 GPL licence that this library has been distributed under, and we are happy to provide support to developers who are
 sharing their work.
-
----
-[Previous Tutorial](/Tutorials/Tutorial-3-Validating-the-Accuracy-of-a-Model) - Validating the Accuracy of a Model
-
-[Next Tutorial](/Tutorials/Tutorial-5-Building-Code-for-the-LEON-3) - Building Code for the LEON 3
