@@ -139,8 +139,3 @@ $
 If you've managed to build and run the project above, then congratulations your installation was
 successful. Now you're ready to work through the tutorials.
 
-[First Tutorial](/Tutorials/Tutorial-1-Exporting-a-Basic-MNIST-Classifier) - Exporting a basic MNIST Classifier
-
-##### Troubleshooting
-TODO
-
