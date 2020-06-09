@@ -2,7 +2,7 @@
 ### Basic Installation
 
 ##### Prerequisites
-* [TensorFlow Version 1.4.0 or higher](https://www.tensorflow.org/install)
+* [TensorFlow Version 1.13.0 or higher](https://www.tensorflow.org/install)
 * Python3
 * [Eigen Linear Algebra Library Version 3.3.7 or higher](https://bitbucket.org/eigen/eigen/src/default/)
 
