@@ -18,7 +18,7 @@ by Airbus.
 
 If you use this library in further research please cite the following publication:
 
-* Insert AHS paper citation here.
+* [Blacker, P., Bridges, C.P., Hadfield, S., 2019, July. Rapid Prototyping of Deep Learning Models on Radiation Hardened CPUs. In Thirteenth NASA/ESA Conference on Adaptive Hardware and Systems (AHS 2019). IEEE.](http://epubs.surrey.ac.uk/852310/1/Rapid%20Prototyping%20of%20Deep%20Learning%20Models%20on%20Radiation%20Hardened%20CPUs.pdf)
 
 ### Guides
 
